@@ -1,4 +1,4 @@
-  GNU nano 2.5.3                                                         File: backgroud.sh                                                                                                                         
+ `  GNU nano 2.5.3                                                         File: backgroud.sh                                                                                                                         
 
 #!/bin/bash
 a=0
@@ -17,3 +17,4 @@ gsettings set org.gnome.desktop.background picture-uri "file://$PIC"
 sleep 10
 done
 
+`
